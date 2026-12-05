@@ -41,7 +41,7 @@ Gangnam is the Seoul of glass towers, K-pop agencies and late-night barbecue —
 
 Three members of the Joseon royal family are buried here: **King Seongjong**, the dynasty's 9th king, and his wife **Queen Jeonghyeon** share Seolleung, while their son **King Jungjong**, the 11th king, lies in Jeongneung. In 2009 the Joseon royal tombs were listed together as a UNESCO World Heritage Site, and this is the easiest one of the group to reach from central Seoul.
 
-What makes it worth a detour is the contrast. You walk along a stone path through pine trees toward a 500-year-old ritual hall, look up, and there's a wall of office towers behind it. Entry is ₩1,000, there's no booking, and in winter it's quiet enough that you may have long stretches of path to yourself.
+What makes it worth a detour is the contrast. You walk along a stone path through pine trees toward a Joseon-era ritual hall, look up, and there's a wall of office towers behind it. Entry is ₩1,000, there's no booking, and in winter it's quiet enough that you may have long stretches of path to yourself.
 
 > **Heads up:** The photos in this guide were taken in summer and at dusk in other years, not this December. Expect brown lawns, bare deciduous trees and colder light in winter — though the pine woods stay green year-round.
 
