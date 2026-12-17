@@ -1,0 +1,24 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Top,Noto Sans CJK KR Black,78,&H00FFFFFF,&H00FFFFFF,&H00194A14,&H8C0E2A0B,-1,0,0,0,100,100,0,0,1,9,4,8,60,160,250,1
+Style: Mid,Noto Sans CJK KR Black,70,&H00FFFFFF,&H00FFFFFF,&H00194A14,&H8C0E2A0B,-1,0,0,0,100,100,0,0,1,8,4,2,60,160,375,1
+Style: Sub,Noto Sans CJK KR Black,42,&H00FFFFFF,&H00FFFFFF,&H00194A14,&H8C0E2A0B,-1,0,0,0,100,100,2,0,1,6,3,8,60,160,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:04.45,Top,,0,0,0,,{\fad(120,80)}지금 팔로우하면\N{\c&H3BD9FF&}진짜 농작물{\c&HFFFFFF&}을 수확할 수 있는\N땅을 드립니다
+Dialogue: 0,0:00:04.45,0:00:07.19,Mid,,0,0,0,,{\fad(120,80)}팔로우하고\N내 땅을 받아보세요
+Dialogue: 0,0:00:07.19,0:00:10.30,Mid,,0,0,0,,{\fad(120,80)}키울 작물을 고르고\N첫 농사를 시작해요
+Dialogue: 0,0:00:10.30,0:00:12.66,Mid,,0,0,0,,{\fad(120,80)}첫 번째 작물은\N고구마예요
+Dialogue: 0,0:00:12.66,0:00:15.21,Mid,,0,0,0,,{\fad(120,80)}재배가 끝나면\N작물이 택배 상자로 향합니다
+Dialogue: 0,0:00:15.21,0:00:17.45,Mid,,0,0,0,,{\fad(120,80)}상자에 담으면\N배송 준비 끝!
+Dialogue: 0,0:00:17.45,0:00:21.13,Mid,,0,0,0,,{\fad(120,80)}첫 수확이 끝나면 팔로워분들께\N진짜 고구마를 보내드려요
+Dialogue: 0,0:00:21.13,0:00:25.00,Top,,0,0,0,,{\fad(120,80)}첫 농장주 모집 중!\N팔로우 + 댓글 ‘{\c&H3BD9FF&}귀농{\c&HFFFFFF&}’
+Dialogue: 0,0:00:00.00,0:00:04.45,Sub,,0,0,0,,{\fad(120,80)}나만의 농사땅 배정
