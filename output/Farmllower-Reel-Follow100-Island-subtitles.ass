@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: S,Noto Sans CJK KR Black,90,&H00FFFFFF,&H00FFFFFF,&H00164214,&H780A2408,-1,0,0,0,100,100,0,0,1,10,5,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:01.90,S,,0,0,0,,{\an5\pos(540,294)\fs120\fsp-2\bord12\shad5\fad(100,80)}팔로우하면
+Dialogue: 1,0:00:00.00,0:00:01.90,S,,0,0,0,,{\an5\pos(540,438)\fs120\fsp-2\bord12\shad5\fad(100,80)}{\1c&H3DCBFF&}내 밭{\1c&HFFFFFF&}이 생김
+Dialogue: 1,0:00:02.15,0:00:03.50,S,,0,0,0,,{\an5\pos(510,1445)\fs90\fsp-2\bord9\shad5\fad(100,80)}거기서 농사지으면,
+Dialogue: 1,0:00:03.55,0:00:05.55,S,,0,0,0,,{\an5\pos(510,1445)\fs90\fsp-2\bord9\shad5\fad(100,80)}{\1c&H3DCBFF&}진짜 농작물{\1c&HFFFFFF&}이 집으로 옴
+Dialogue: 1,0:00:06.10,0:00:08.35,S,,0,0,0,,{\an5\pos(510,1392)\fs90\fsp-2\bord9\shad5\fad(100,80)}팔로워 {\1c&H3DCBFF&}100명{\1c&HFFFFFF&} 모이면
+Dialogue: 1,0:00:06.10,0:00:08.35,S,,0,0,0,,{\an5\pos(510,1500)\fs90\fsp-2\bord9\shad5\fad(100,80)}첫 농사 시작
+Dialogue: 1,0:00:08.65,0:00:10.10,S,,0,0,0,,{\an5\pos(510,1500)\fs90\fsp-2\bord9\shad5\fad(100,80)}첫 작물은 고구마임
+Dialogue: 1,0:00:10.25,0:00:13.00,S,,0,0,0,,{\an5\pos(510,1392)\fs90\fsp-2\bord9\shad5\fad(100,80)}첫 수확 때 추첨해서
+Dialogue: 1,0:00:10.25,0:00:13.00,S,,0,0,0,,{\an5\pos(510,1500)\fs90\fsp-2\bord9\shad5\fad(100,80)}집으로 보내드림
+Dialogue: 1,0:00:13.75,0:00:17.23,S,,0,0,0,,{\an5\pos(540,317)\fs104\fsp-2\bord11\shad5\fad(100,80)}첫 농장주 하고 싶으면
+Dialogue: 1,0:00:13.75,0:00:17.23,S,,0,0,0,,{\an5\pos(540,442)\fs104\fsp-2\bord11\shad5\fad(100,80)}팔로우하고
+Dialogue: 1,0:00:13.75,0:00:17.23,S,,0,0,0,,{\an5\pos(540,580)\fs126\fsp-2\bord11\shad5\fad(100,80)}댓글에 ‘{\1c&H3DCBFF&}귀농{\1c&HFFFFFF&}’
+Dialogue: 0,0:00:02.15,0:00:05.55,S,,0,0,0,,{\an5\pos(510,1553)\fs44\fsp-2\bord6\shad3\1c&HF0F8F0&\fad(120,80)}가상 농지 · 실물 배송은 첫 수확 이벤트 추첨
