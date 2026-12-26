@@ -42,7 +42,7 @@ credits:
 koreanUrl: https://blog.naver.com/flowsbekickin
 ---
 
-If you only have room for one museum on a winter trip to Seoul, this is a strong season to make it the **National Museum of Modern and Contemporary Art, Seoul** (국립현대미술관 서울관, known everywhere as **MMCA Seoul**). Until February 9, 2027, it's hosting the biggest-ever survey of **Do Ho Suh** (서도호), the Korean-born, London-based artist famous for life-size, see-through fabric copies of the homes he has lived in.
+If you only have room for one museum on a winter trip to Seoul, this is a strong season to make it the **National Museum of Modern and Contemporary Art, Seoul** (국립현대미술관 서울관, known everywhere as **MMCA Seoul**). Until February 9, 2027, it's hosting a huge career survey of **Do Ho Suh** (서도호), the Korean-born, London-based artist famous for life-size, see-through fabric copies of the homes he has lived in.
 
 The show brings together more than 500 works from across his career — installations, sculpture, drawings, video and archive material. It's been one of the hottest tickets in town since it opened in late August, and in December the museum added a new centerpiece: a 14-meter-tall, walk-through fabric replica of the corridors and stairs of the New York apartment building where Suh once lived.
 
